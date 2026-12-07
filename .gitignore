@@ -6,7 +6,7 @@ venv/
 *.pth
 *.pt
 *.ckpt
-data/
+/data/
 runs/
 expts/
 wandb/
