@@ -1,0 +1,17 @@
+{
+  "response_ce": 0.7151347962698029,
+  "response_ppl": 2.0444622495704117,
+  "response_tokens": 48454,
+  "bleu": 62.031769645997386,
+  "rouge_l": 73.35398536780512,
+  "kaggle_score": 67.69287750690125,
+  "settings": {
+    "bleu": "nrefs:var|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "rouge_l": "rouge-score 0.1.2; rougeL F1; no stemming; best reference; mean; 0-100"
+  },
+  "split": "dev",
+  "evaluated_inputs": 1665,
+  "available_inputs": 1665,
+  "seed": 11785,
+  "checkpoint": "<local-checkpoint>"
+}

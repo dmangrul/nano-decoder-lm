@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.pth
+*.pt
+*.ckpt
+data/
+runs/
+expts/
+wandb/
+.DS_Store
+*.log
+.pytest_cache/
